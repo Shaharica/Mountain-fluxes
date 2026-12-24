@@ -1,0 +1,7 @@
+{
+    "layer1": 8,
+    "layer2": 9,
+    "activation": "relu",
+    "alpha": 0.006037485865940498,
+    "solver": "lbfgs"
+}

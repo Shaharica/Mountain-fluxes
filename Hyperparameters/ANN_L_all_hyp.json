@@ -1,0 +1,7 @@
+{
+    "layer1": 4,
+    "layer2": 4,
+    "activation": "tanh",
+    "alpha": 0.0018477655055440742,
+    "solver": "lbfgs"
+}
